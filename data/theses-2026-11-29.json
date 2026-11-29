@@ -1,0 +1,32 @@
+[
+  {
+    "thesis": "The agent gold rush is over; the agent operations layer is the new DevOps — whoever owns cost-per-task accounting, observability, and rollback for agent fleets owns the budget line.",
+    "why_now": "In the same two weeks, Airbnb went public about running coding agents on a cost-per-task basis, iFood scaled them across 15,000 repos, and Anthropic shipped Claude Ship to let agents approve code changes — agents are now production systems with real spend, and nobody has the Datadog for them yet.",
+    "evidence": [
+      "How Airbnb uses cost per task to operate coding agents on Amazon Bedrock",
+      "How iFood scales coding agents across 15,000 repositories",
+      "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes"
+    ],
+    "angle": "Build FinOps-plus-observability for agent fleets: per-task cost attribution, anomaly detection on agent spend, one-click kill switches and rollback of agent actions — sell to the platform teams now being asked to justify agent budgets."
+  },
+  {
+    "thesis": "Inference's real bottleneck is memory movement, not FLOPs — and the $7.5B Decart deal proves the hyperscalers will pay billions for software that squeezes more tokens per watt out of whatever silicon is available.",
+    "why_now": "Over 80% of scale-up traffic is now just memory moving around, Amazon just bought Decart to narrow the silicon gap with Nvidia through software, and Marlowe raised $277M to build inference clusters on non-Nvidia chips — the economics of inference are being renegotiated in public.",
+    "evidence": [
+      "AI's hidden energy tax: More than 80% of scale-up traffic is just memory moving around",
+      "Amazon's Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
+      "Marlowe raises $277M to build inference clusters with chips from Nvidia rivals"
+    ],
+    "angle": "Build at the memory wall: KV-cache compression and routing, cross-chip inference portability, or workload schedulers that make second-tier accelerators perform like first-tier ones — the buyer is every neocloud and enterprise that can't get enough Nvidia supply."
+  },
+  {
+    "thesis": "Agents are becoming economic actors before anyone has built them a wallet, a receipt, or a liability policy — the rails for agent commerce are the missing infrastructure of the next cycle.",
+    "why_now": "ChatGPT shipped a wallet, AWS wired x402 payments into Bedrock AgentCore, and travel and shopping agents are already booking and buying — while banks simultaneously disclaimed liability when those same agents get hacked.",
+    "evidence": [
+      "ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡",
+      "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+      "More banks say customers using AI agents are on their own — even if they get hacked"
+    ],
+    "angle": "Build agent-native money plumbing: scoped spending credentials with per-task limits, escrow and dispute resolution for agent purchases, and insurance against agent-caused loss — the trust layer that lets enterprises actually let agents spend."
+  }
+]
