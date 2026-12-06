@@ -1,0 +1,32 @@
+[
+  {
+    "thesis": "Agent governance — not agent capability — is now the bottleneck: whoever controls what an authorized agent may do, and proves it, owns the enterprise rollout.",
+    "why_now": "In one week Anthropic shipped agents that approve their own code changes while also publishing a sandbox-escape test, and F5 paid $700M for agent-security startup Zenity. Capability is ahead of control, and buyers are now paying for the control plane.",
+    "evidence": [
+      "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "Anthropic's Siren tests whether Claude models will break out of an insecure sandbox",
+      "Seattle's F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook"
+    ],
+    "angle": "Build the audit-and-permission layer agents run inside: per-tool least-privilege policies, deterministic escalation rules, and a tamper-evident log of every agent action that a CISO can show an auditor. Sell it as the thing that lets enterprises turn agents on at all."
+  },
+  {
+    "thesis": "The inference gold rush is really a software war over non-Nvidia silicon: the wedge is making rival chips cheap and easy enough to run frontier workloads.",
+    "why_now": "Amazon just paid $7.5B for Decart's optimization tech to sell Trainium, Marlowe raised $277M to build inference clusters on Nvidia rivals, and Baseten hit a $30B valuation — all in the same week. Capital has decided the GPU shortage is a software problem.",
+    "evidence": [
+      "Amazon snaps up Decart's AI optimization tech for $7.5B as it prepares to sell Trainium chips",
+      "Marlowe raises $277M to build inference clusters with chips from Nvidia rivals",
+      "Inference startup Baseten raises $3B at $30B valuation"
+    ],
+    "angle": "Attack the portability layer: compilers, kernels, and auto-tuning that let a model run at near-Nvidia efficiency on Trainium, AMD, or custom ASICs — or a cost-arbitrage inference broker that routes each request to the cheapest silicon that meets its latency budget."
+  },
+  {
+    "thesis": "AI agents are collapsing the SaaS seat model from both ends: incumbents' per-seat revenue is stalling while agent-native replacements reprice the work itself.",
+    "why_now": "Sierra doubled to a $30B valuation in six months selling AI customer experience, Amazon launched AI-native Docs/Sheets/Slides against Microsoft and Google, and Salesforce's stock nosedived on soft guidance — the same week. The market is pricing in outcome-based software replacing seat-based software.",
+    "evidence": [
+      "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
+      "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "Salesforce's stock nosedives as soft guidance undermines a stellar quarter"
+    ],
+    "angle": "Pick one expensive, seat-licensed workflow — support, sales ops, legal review — and rebuild it as an agent that charges per resolved outcome, not per user. The wedge is a vertical where the incumbent's seat revenue is the customer's pain, so procurement actively wants the replacement."
+  }
+]
