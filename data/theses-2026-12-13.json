@@ -1,0 +1,32 @@
+[
+  {
+    "thesis": "The agent control plane — identity, least-privilege tool access, and audit — is becoming a separate security layer that neither model labs nor clouds will be trusted to own alone.",
+    "why_now": "Managed agents just landed inside Bedrock while, in the same week, Runlayer and Formal raised large rounds and F5 paid $700M for Zenity, signalling enterprises will deploy agents faster than their existing IAM and network controls can govern them.",
+    "evidence": [
+      "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+      "Seattle’s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook"
+    ],
+    "angle": "Build a vendor-neutral policy proxy for MCP/tool calls: per-agent identity, scoped credentials minted per task, and replayable audit logs, sold first to teams running agents across Bedrock, OpenAI, and self-hosted models."
+  },
+  {
+    "thesis": "Inference FinOps is shifting from monthly bill reporting to real-time runtime control, because cost-per-task — not token price — is now the unit enterprises actually budget.",
+    "why_now": "GPT-6.3 claims 3x cheaper cost per task even as Baseten raises $3B at a $30B valuation, so cheaper models will induce longer, more autonomous runs whose total spend is harder, not easier, to predict.",
+    "evidence": [
+      "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
+      "Inference startup Baseten raises $3B at $30B valuation",
+      "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode"
+    ],
+    "angle": "Build a budget-enforcing router that sits in the request path: forecast task cost, downgrade or stop runaway agent loops, and charge back by outcome, starting with coding and support agents where runaway loops are visible."
+  },
+  {
+    "thesis": "Power, cooling, and community licence — not GPUs — are the binding constraint on new AI capacity, creating a software wedge between data centers and the grid.",
+    "why_now": "Karman raised $320M backed by Google and Microsoft for cooling while DeepMind and NVIDIA both push grid-flexible data centers and SpaceX builds a 64-foot wall against complaints, showing capacity is now negotiated with utilities and neighbours, not just procured.",
+    "evidence": [
+      "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
+      "Easing power grid congestion",
+      "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid"
+    ],
+    "angle": "Build workload-shaping software that treats megawatts as a schedulable resource: shift deferrable training and batch inference to grid-friendly windows and prove curtailment to utilities in exchange for faster interconnection."
+  }
+]
