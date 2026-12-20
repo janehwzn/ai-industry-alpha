@@ -1,0 +1,32 @@
+[
+  {
+    "thesis": "Agent security is moving from prompt guardrails to a network and identity control plane — whoever owns least-privilege access, egress, and audit for agents owns the enterprise deployment gate.",
+    "why_now": "Agents are now reaching production data and tools, and in a single week Formal, Xage, and Runlayer raised $35M, $65M, and $90M respectively to police that access, while AWS shipped unified agent authentication and policy authoring. Enterprises will not scale agent fleets they cannot bound, revoke, and replay.",
+    "evidence": [
+      "Formal raises $35M to enforce least-privilege security for AI agents at the network layer",
+      "Xage Security raises $65M to protect critical infrastructure and AI agents",
+      "Agentic security startup Runlayer gets $90M in funding from Iconiq, Khosla and Microsoft bigwigs"
+    ],
+    "angle": "Build the wedge below the framework: per-agent identity, short-lived scoped credentials per tool, and an egress proxy that logs intent, data touched, and policy decision for every call. Sell first to teams already running agents against production databases, where one over-privileged run is an incident, not a demo bug."
+  },
+  {
+    "thesis": "The binding constraint on AI capacity is shifting from GPUs to watts and heat removal, so power-aware scheduling and cooling are becoming inference infrastructure, not facilities overhead.",
+    "why_now": "Karman closed $320M for data-center cooling, Kara raised to cool chips with lab-grown diamonds, and Neuralwatt raised to extract more AI from power data centers already have but underuse. When interconnect queues and thermal limits cap utilization, a watt recovered is cheaper and faster than a rack added.",
+    "evidence": [
+      "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft",
+      "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have",
+      "Kara raises $8.2M to cool AI chips with lab-grown diamonds"
+    ],
+    "angle": "Attack the software seam first: a scheduler that co-optimizes batching, model placement, and clock/power caps against real thermal and power headroom, priced on tokens per watt gained. It needs no new hardware, proves ROI on existing fleets, and creates the telemetry layer cooling vendors will later have to integrate with."
+  },
+  {
+    "thesis": "Physical AI's bottleneck is not robot models but training data, simulation, and testing — the picks-and-shovels layer for robot learning is being funded like a platform category.",
+    "why_now": "Mecka raised $126M at a $1.4B valuation selling robot training data, Workstream is paying hourly workers to demonstrate real jobs, Lyte turns physical spaces into simulation-ready environments, and AMD bought a robot-testing startup. As foundation models commoditize, whoever supplies verified demonstrations and eval environments controls deployment speed.",
+    "evidence": [
+      "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "Workstream AI wants hourly workers to show robots how the job is done",
+      "Physical AI perception startup Lyte launches reality-to-simulation solution to assist robotic training"
+    ],
+    "angle": "Pick one vertical where demonstrations are scarce and failures are expensive — warehouse exception handling, lab automation, or factory assembly — and own the full loop: capture, label, sim reconstruction, and pass/fail evals. Sell deployment readiness per site, not raw hours of video, so the data compounds into a moat competitors cannot scrape."
+  }
+]
