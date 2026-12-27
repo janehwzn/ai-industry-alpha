@@ -1,0 +1,32 @@
+[
+  {
+    "thesis": "Agent security is splitting off as its own control plane, separate from the model and cloud vendors selling the agents.",
+    "why_now": "In two weeks Cyera raised $1B for agent safety, Doppel and Aurascape raised nine figures, and Google shipped real-time agent oversight — while agents are getting computer-use and production access faster than enterprises can govern them. Buyers will not trust the agent vendor to grade its own homework.",
+    "evidence": [
+      "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "Doppel raises $150M at $1.25B valuation to protect people and AI agents from phishing",
+      "Bringing real-time security oversight to AI agents"
+    ],
+    "angle": "Build the vendor-neutral runtime layer: agent identity, per-tool-call policy enforcement, and tamper-evident audit trails that sit across OpenAI, Anthropic, and Bedrock fleets. Sell first to regulated teams deploying computer-use agents, where one rogue action is a compliance event, not a bug."
+  },
+  {
+    "thesis": "The AI build-out bottleneck has moved from buying GPUs to unlocking power and cooling in buildings that already exist.",
+    "why_now": "Oracle is touting funding through 2030 for its build-out while startups raise to cool chips with lab-grown diamonds and to squeeze more compute from existing power envelopes. New data centers take years; stranded capacity in current facilities is the only supply that can arrive on inference-demand timelines.",
+    "evidence": [
+      "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have",
+      "AI inference meets infrastructure reality as SambaNova puts existing data centers to work"
+    ],
+    "angle": "Attack the retrofit stack: per-rack power/thermal telemetry plus orchestration software that schedules inference against real-time power and cooling headroom, priced per unlocked megawatt. Land with colocation and enterprise DC operators who have GPUs they cannot fully power."
+  },
+  {
+    "thesis": "As model intelligence gets cheaper, the harness, evals, and context layer around the model become the defensible product.",
+    "why_now": "Earendil raised $25M just for agent harnesses, Databricks open-sourced its ontology to fight for the context layer, and ClickHouse raised $500M as a database for agents — all while frontier cost per token keeps collapsing. Differentiation is moving from which model you call to how reliably your system behaves around it.",
+    "evidence": [
+      "Agent harness developer Earendil raises $25M in seed funding",
+      "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "ClickHouse raises $500M at $25B valuation from Goldman Sachs"
+    ],
+    "angle": "Build a portable harness-plus-evals layer: trace capture, regression evals on production workloads, and trace-to-training feedback loops that work across model providers. The wedge is switching-cost insurance — teams adopt it to avoid lock-in, then it becomes their system of record for agent quality."
+  }
+]
